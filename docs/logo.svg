@@ -1,0 +1,57 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A90D9"/>
+      <stop offset="100%" stop-color="#67B8F7"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5BA0E8"/>
+      <stop offset="100%" stop-color="#3A7BD5"/>
+    </linearGradient>
+  </defs>
+  <!-- Image frame A -->
+  <rect x="8" y="12" width="52" height="52" rx="6" fill="none" stroke="url(#g1)" stroke-width="3" opacity="0.7"/>
+  <rect x="14" y="18" width="40" height="40" rx="4" fill="url(#g2)" opacity="0.08"/>
+  <!-- Mountain-like shape in A -->
+  <polyline points="18,52 30,30 38,40 48,26 54,52" fill="none" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- Sun circle in A -->
+  <circle cx="44" cy="26" r="5" fill="none" stroke="url(#g1)" stroke-width="2" opacity="0.5"/>
+
+  <!-- Image frame B (slightly shifted) -->
+  <rect x="44" y="30" width="52" height="52" rx="6" fill="none" stroke="#E8796B" stroke-width="3" opacity="0.7"/>
+  <rect x="50" y="36" width="40" height="40" rx="4" fill="#E8796B" opacity="0.06"/>
+  <!-- Shape in B -->
+  <polyline points="54,70 66,48 74,58 84,44 90,70" fill="none" stroke="#E8796B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- Sun circle in B -->
+  <circle cx="80" cy="44" r="5" fill="none" stroke="#E8796B" stroke-width="2" opacity="0.5"/>
+
+  <!-- Overlap indicator -->
+  <line x1="46" y1="62" x2="50" y2="68" stroke="#E8796B" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Feature matching dots -->
+  <circle cx="32" cy="28" r="2.5" fill="#4A90D9" opacity="0.8"/>
+  <circle cx="36" cy="36" r="2.5" fill="#4A90D9" opacity="0.8"/>
+  <circle cx="62" cy="46" r="2.5" fill="#E8796B" opacity="0.8"/>
+  <circle cx="66" cy="54" r="2.5" fill="#E8796B" opacity="0.8"/>
+  <!-- Connection lines -->
+  <line x1="34" y1="28" x2="61" y2="46" stroke="#999" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+  <line x1="38" y1="36" x2="65" y2="54" stroke="#999" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+  <!-- Color spectrum bar -->
+  <defs>
+    <linearGradient id="spec" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#3498db"/>
+      <stop offset="25%" stop-color="#2ecc71"/>
+      <stop offset="50%" stop-color="#f1c40f"/>
+      <stop offset="75%" stop-color="#e67e22"/>
+      <stop offset="100%" stop-color="#e74c3c"/>
+    </linearGradient>
+  </defs>
+  <rect x="108" y="36" width="100" height="10" rx="5" fill="url(#spec)" opacity="0.7"/>
+  <text x="108" y="60" font-family="Arial, sans-serif" font-size="10" fill="#888" font-weight="500">ΔI ΔCt ΔCp</text>
+
+  <!-- Title text -->
+  <text x="108" y="82" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1A1A2E">Image Compare</text>
+  <text x="230" y="82" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#888" dy="-2">区域化颜色亮度对比</text>
+</svg>
